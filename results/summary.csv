@@ -1,0 +1,3 @@
+Model,Overall Acc (%),Overall Hall (%),Illusion Acc (%),Standard Acc (%),Low Ambig Acc (%),Medium Ambig Acc (%),High Ambig Acc (%),N
+blip2,0.0,100.0,0.0,0.0,0.0,0.0,0.0,45
+llava,28.9,55.6,40.0,20.0,40.0,6.7,40.0,45

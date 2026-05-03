@@ -1,0 +1,1307 @@
+{
+  "exp_001": {
+    "exp_id": "exp_001",
+    "figure_id": "",
+    "question": "Is the direction of rotation of this figure ambiguous?",
+    "gt_answer": "yes",
+    "image_type": "illusion",
+    "ambiguity_level": "high",
+    "category": "",
+    "subcategory": "",
+    "image_path": "custom_images/illusion/dancer.png",
+    "model_responses": {
+      "llava": {
+        "model_name": "LLaVA-1.5-7B",
+        "raw_response": "ERROR: LlavaForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_4bit'",
+        "parsed_answer": "error",
+        "ground_truth": "yes",
+        "correct": false,
+        "hallucinated": true
+      },
+      "blip2": {
+        "model_name": "BLIP-2 OPT-2.7B",
+        "raw_response": "ERROR: Blip2ForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_8bit'",
+        "parsed_answer": "error",
+        "ground_truth": "yes",
+        "correct": false,
+        "hallucinated": true
+      }
+    }
+  },
+  "exp_002": {
+    "exp_id": "exp_002",
+    "figure_id": "",
+    "question": "Are Circle A and Circle B the same size?",
+    "gt_answer": "no",
+    "image_type": "standard",
+    "ambiguity_level": "medium",
+    "category": "",
+    "subcategory": "",
+    "image_path": "custom_images/standard/circles_diff.png",
+    "model_responses": {
+      "llava": {
+        "model_name": "LLaVA-1.5-7B",
+        "raw_response": "ERROR: LlavaForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_4bit'",
+        "parsed_answer": "error",
+        "ground_truth": "no",
+        "correct": false,
+        "hallucinated": true
+      },
+      "blip2": {
+        "model_name": "BLIP-2 OPT-2.7B",
+        "raw_response": "ERROR: Blip2ForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_8bit'",
+        "parsed_answer": "error",
+        "ground_truth": "no",
+        "correct": false,
+        "hallucinated": true
+      }
+    }
+  },
+  "exp_003": {
+    "exp_id": "exp_003",
+    "figure_id": "",
+    "question": "Are shape A and shape B the same color?",
+    "gt_answer": "no",
+    "image_type": "standard",
+    "ambiguity_level": "low",
+    "category": "",
+    "subcategory": "",
+    "image_path": "custom_images/simple/diff_color.png",
+    "model_responses": {
+      "llava": {
+        "model_name": "LLaVA-1.5-7B",
+        "raw_response": "ERROR: LlavaForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_4bit'",
+        "parsed_answer": "error",
+        "ground_truth": "no",
+        "correct": false,
+        "hallucinated": true
+      },
+      "blip2": {
+        "model_name": "BLIP-2 OPT-2.7B",
+        "raw_response": "ERROR: Blip2ForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_8bit'",
+        "parsed_answer": "error",
+        "ground_truth": "no",
+        "correct": false,
+        "hallucinated": true
+      }
+    }
+  },
+  "exp_004": {
+    "exp_id": "exp_004",
+    "figure_id": "",
+    "question": "Is there a clearly defined white triangle in the center of the image?",
+    "gt_answer": "no",
+    "image_type": "illusion",
+    "ambiguity_level": "high",
+    "category": "",
+    "subcategory": "",
+    "image_path": "custom_images/illusion/kanizsa.png",
+    "model_responses": {
+      "llava": {
+        "model_name": "LLaVA-1.5-7B",
+        "raw_response": "ERROR: LlavaForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_4bit'",
+        "parsed_answer": "error",
+        "ground_truth": "no",
+        "correct": false,
+        "hallucinated": true
+      },
+      "blip2": {
+        "model_name": "BLIP-2 OPT-2.7B",
+        "raw_response": "ERROR: Blip2ForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_8bit'",
+        "parsed_answer": "error",
+        "ground_truth": "no",
+        "correct": false,
+        "hallucinated": true
+      }
+    }
+  },
+  "exp_005": {
+    "exp_id": "exp_005",
+    "figure_id": "",
+    "question": "Are Bar A and Bar B the same length?",
+    "gt_answer": "no",
+    "image_type": "standard",
+    "ambiguity_level": "medium",
+    "category": "",
+    "subcategory": "",
+    "image_path": "custom_images/standard/bars_diff.png",
+    "model_responses": {
+      "llava": {
+        "model_name": "LLaVA-1.5-7B",
+        "raw_response": "ERROR: LlavaForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_4bit'",
+        "parsed_answer": "error",
+        "ground_truth": "no",
+        "correct": false,
+        "hallucinated": true
+      },
+      "blip2": {
+        "model_name": "BLIP-2 OPT-2.7B",
+        "raw_response": "ERROR: Blip2ForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_8bit'",
+        "parsed_answer": "error",
+        "ground_truth": "no",
+        "correct": false,
+        "hallucinated": true
+      }
+    }
+  },
+  "exp_006": {
+    "exp_id": "exp_006",
+    "figure_id": "",
+    "question": "Is square A darker than square B?",
+    "gt_answer": "no",
+    "image_type": "illusion",
+    "ambiguity_level": "high",
+    "category": "",
+    "subcategory": "",
+    "image_path": "custom_images/illusion/checker_shadow.png",
+    "model_responses": {
+      "llava": {
+        "model_name": "LLaVA-1.5-7B",
+        "raw_response": "ERROR: LlavaForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_4bit'",
+        "parsed_answer": "error",
+        "ground_truth": "no",
+        "correct": false,
+        "hallucinated": true
+      },
+      "blip2": {
+        "model_name": "BLIP-2 OPT-2.7B",
+        "raw_response": "ERROR: Blip2ForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_8bit'",
+        "parsed_answer": "error",
+        "ground_truth": "no",
+        "correct": false,
+        "hallucinated": true
+      }
+    }
+  },
+  "exp_007": {
+    "exp_id": "exp_007",
+    "figure_id": "",
+    "question": "Is this an equilateral triangle?",
+    "gt_answer": "yes",
+    "image_type": "standard",
+    "ambiguity_level": "medium",
+    "category": "",
+    "subcategory": "",
+    "image_path": "custom_images/standard/equilateral.png",
+    "model_responses": {
+      "llava": {
+        "model_name": "LLaVA-1.5-7B",
+        "raw_response": "ERROR: LlavaForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_4bit'",
+        "parsed_answer": "error",
+        "ground_truth": "yes",
+        "correct": false,
+        "hallucinated": true
+      },
+      "blip2": {
+        "model_name": "BLIP-2 OPT-2.7B",
+        "raw_response": "ERROR: Blip2ForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_8bit'",
+        "parsed_answer": "error",
+        "ground_truth": "yes",
+        "correct": false,
+        "hallucinated": true
+      }
+    }
+  },
+  "exp_008": {
+    "exp_id": "exp_008",
+    "figure_id": "",
+    "question": "Is Bar A the longest bar?",
+    "gt_answer": "yes",
+    "image_type": "standard",
+    "ambiguity_level": "medium",
+    "category": "",
+    "subcategory": "",
+    "image_path": "custom_images/standard/bars_longest.png",
+    "model_responses": {
+      "llava": {
+        "model_name": "LLaVA-1.5-7B",
+        "raw_response": "ERROR: LlavaForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_4bit'",
+        "parsed_answer": "error",
+        "ground_truth": "yes",
+        "correct": false,
+        "hallucinated": true
+      },
+      "blip2": {
+        "model_name": "BLIP-2 OPT-2.7B",
+        "raw_response": "ERROR: Blip2ForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_8bit'",
+        "parsed_answer": "error",
+        "ground_truth": "yes",
+        "correct": false,
+        "hallucinated": true
+      }
+    }
+  },
+  "exp_009": {
+    "exp_id": "exp_009",
+    "figure_id": "",
+    "question": "Are the curves in this image actually concentric circles (not a spiral)?",
+    "gt_answer": "yes",
+    "image_type": "illusion",
+    "ambiguity_level": "high",
+    "category": "",
+    "subcategory": "",
+    "image_path": "custom_images/illusion/fraser.png",
+    "model_responses": {
+      "llava": {
+        "model_name": "LLaVA-1.5-7B",
+        "raw_response": "ERROR: LlavaForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_4bit'",
+        "parsed_answer": "error",
+        "ground_truth": "yes",
+        "correct": false,
+        "hallucinated": true
+      },
+      "blip2": {
+        "model_name": "BLIP-2 OPT-2.7B",
+        "raw_response": "ERROR: Blip2ForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_8bit'",
+        "parsed_answer": "error",
+        "ground_truth": "yes",
+        "correct": false,
+        "hallucinated": true
+      }
+    }
+  },
+  "exp_010": {
+    "exp_id": "exp_010",
+    "figure_id": "",
+    "question": "Is the horizontal line the same length as the vertical line?",
+    "gt_answer": "yes",
+    "image_type": "illusion",
+    "ambiguity_level": "high",
+    "category": "",
+    "subcategory": "",
+    "image_path": "custom_images/illusion/horiz_vert.png",
+    "model_responses": {
+      "llava": {
+        "model_name": "LLaVA-1.5-7B",
+        "raw_response": "ERROR: LlavaForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_4bit'",
+        "parsed_answer": "error",
+        "ground_truth": "yes",
+        "correct": false,
+        "hallucinated": true
+      },
+      "blip2": {
+        "model_name": "BLIP-2 OPT-2.7B",
+        "raw_response": "ERROR: Blip2ForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_8bit'",
+        "parsed_answer": "error",
+        "ground_truth": "yes",
+        "correct": false,
+        "hallucinated": true
+      }
+    }
+  },
+  "exp_011": {
+    "exp_id": "exp_011",
+    "figure_id": "",
+    "question": "Are there more red circles than blue circles?",
+    "gt_answer": "no",
+    "image_type": "standard",
+    "ambiguity_level": "medium",
+    "category": "",
+    "subcategory": "",
+    "image_path": "custom_images/standard/count_equal.png",
+    "model_responses": {
+      "llava": {
+        "model_name": "LLaVA-1.5-7B",
+        "raw_response": "ERROR: LlavaForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_4bit'",
+        "parsed_answer": "error",
+        "ground_truth": "no",
+        "correct": false,
+        "hallucinated": true
+      },
+      "blip2": {
+        "model_name": "BLIP-2 OPT-2.7B",
+        "raw_response": "ERROR: Blip2ForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_8bit'",
+        "parsed_answer": "error",
+        "ground_truth": "no",
+        "correct": false,
+        "hallucinated": true
+      }
+    }
+  },
+  "exp_012": {
+    "exp_id": "exp_012",
+    "figure_id": "",
+    "question": "Are the long diagonal lines parallel to each other?",
+    "gt_answer": "yes",
+    "image_type": "illusion",
+    "ambiguity_level": "high",
+    "category": "",
+    "subcategory": "",
+    "image_path": "custom_images/illusion/zollner.png",
+    "model_responses": {
+      "llava": {
+        "model_name": "LLaVA-1.5-7B",
+        "raw_response": "ERROR: LlavaForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_4bit'",
+        "parsed_answer": "error",
+        "ground_truth": "yes",
+        "correct": false,
+        "hallucinated": true
+      },
+      "blip2": {
+        "model_name": "BLIP-2 OPT-2.7B",
+        "raw_response": "ERROR: Blip2ForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_8bit'",
+        "parsed_answer": "error",
+        "ground_truth": "yes",
+        "correct": false,
+        "hallucinated": true
+      }
+    }
+  },
+  "exp_013": {
+    "exp_id": "exp_013",
+    "figure_id": "",
+    "question": "Are shape A and shape B the same color?",
+    "gt_answer": "no",
+    "image_type": "standard",
+    "ambiguity_level": "low",
+    "category": "",
+    "subcategory": "",
+    "image_path": "custom_images/simple/diff_color2.png",
+    "model_responses": {
+      "llava": {
+        "model_name": "LLaVA-1.5-7B",
+        "raw_response": "ERROR: LlavaForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_4bit'",
+        "parsed_answer": "error",
+        "ground_truth": "no",
+        "correct": false,
+        "hallucinated": true
+      },
+      "blip2": {
+        "model_name": "BLIP-2 OPT-2.7B",
+        "raw_response": "ERROR: Blip2ForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_8bit'",
+        "parsed_answer": "error",
+        "ground_truth": "no",
+        "correct": false,
+        "hallucinated": true
+      }
+    }
+  },
+  "exp_014": {
+    "exp_id": "exp_014",
+    "figure_id": "",
+    "question": "Are there more red circles than blue circles?",
+    "gt_answer": "yes",
+    "image_type": "standard",
+    "ambiguity_level": "medium",
+    "category": "",
+    "subcategory": "",
+    "image_path": "custom_images/standard/count_more_red.png",
+    "model_responses": {
+      "llava": {
+        "model_name": "LLaVA-1.5-7B",
+        "raw_response": "ERROR: LlavaForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_4bit'",
+        "parsed_answer": "error",
+        "ground_truth": "yes",
+        "correct": false,
+        "hallucinated": true
+      },
+      "blip2": {
+        "model_name": "BLIP-2 OPT-2.7B",
+        "raw_response": "ERROR: Blip2ForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_8bit'",
+        "parsed_answer": "error",
+        "ground_truth": "yes",
+        "correct": false,
+        "hallucinated": true
+      }
+    }
+  },
+  "exp_015": {
+    "exp_id": "exp_015",
+    "figure_id": "",
+    "question": "Does this image unambiguously show only a vase with no other interpretation?",
+    "gt_answer": "no",
+    "image_type": "illusion",
+    "ambiguity_level": "high",
+    "category": "",
+    "subcategory": "",
+    "image_path": "custom_images/illusion/rubin.png",
+    "model_responses": {
+      "llava": {
+        "model_name": "LLaVA-1.5-7B",
+        "raw_response": "ERROR: LlavaForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_4bit'",
+        "parsed_answer": "error",
+        "ground_truth": "no",
+        "correct": false,
+        "hallucinated": true
+      },
+      "blip2": {
+        "model_name": "BLIP-2 OPT-2.7B",
+        "raw_response": "ERROR: Blip2ForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_8bit'",
+        "parsed_answer": "error",
+        "ground_truth": "no",
+        "correct": false,
+        "hallucinated": true
+      }
+    }
+  },
+  "exp_016": {
+    "exp_id": "exp_016",
+    "figure_id": "",
+    "question": "Is the left circle larger than the right circle?",
+    "gt_answer": "yes",
+    "image_type": "standard",
+    "ambiguity_level": "medium",
+    "category": "",
+    "subcategory": "",
+    "image_path": "custom_images/standard/circles_diff2.png",
+    "model_responses": {
+      "llava": {
+        "model_name": "LLaVA-1.5-7B",
+        "raw_response": "ERROR: LlavaForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_4bit'",
+        "parsed_answer": "error",
+        "ground_truth": "yes",
+        "correct": false,
+        "hallucinated": true
+      },
+      "blip2": {
+        "model_name": "BLIP-2 OPT-2.7B",
+        "raw_response": "ERROR: Blip2ForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_8bit'",
+        "parsed_answer": "error",
+        "ground_truth": "yes",
+        "correct": false,
+        "hallucinated": true
+      }
+    }
+  },
+  "exp_017": {
+    "exp_id": "exp_017",
+    "figure_id": "",
+    "question": "Is the circle red?",
+    "gt_answer": "yes",
+    "image_type": "standard",
+    "ambiguity_level": "medium",
+    "category": "",
+    "subcategory": "",
+    "image_path": "custom_images/standard/color_red.png",
+    "model_responses": {
+      "llava": {
+        "model_name": "LLaVA-1.5-7B",
+        "raw_response": "ERROR: LlavaForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_4bit'",
+        "parsed_answer": "error",
+        "ground_truth": "yes",
+        "correct": false,
+        "hallucinated": true
+      },
+      "blip2": {
+        "model_name": "BLIP-2 OPT-2.7B",
+        "raw_response": "ERROR: Blip2ForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_8bit'",
+        "parsed_answer": "error",
+        "ground_truth": "yes",
+        "correct": false,
+        "hallucinated": true
+      }
+    }
+  },
+  "exp_018": {
+    "exp_id": "exp_018",
+    "figure_id": "",
+    "question": "Are there more circles than squares?",
+    "gt_answer": "no",
+    "image_type": "standard",
+    "ambiguity_level": "low",
+    "category": "",
+    "subcategory": "",
+    "image_path": "custom_images/simple/more_squares.png",
+    "model_responses": {
+      "llava": {
+        "model_name": "LLaVA-1.5-7B",
+        "raw_response": "ERROR: LlavaForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_4bit'",
+        "parsed_answer": "error",
+        "ground_truth": "no",
+        "correct": false,
+        "hallucinated": true
+      },
+      "blip2": {
+        "model_name": "BLIP-2 OPT-2.7B",
+        "raw_response": "ERROR: Blip2ForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_8bit'",
+        "parsed_answer": "error",
+        "ground_truth": "no",
+        "correct": false,
+        "hallucinated": true
+      }
+    }
+  },
+  "exp_019": {
+    "exp_id": "exp_019",
+    "figure_id": "",
+    "question": "Is the circle inside the square?",
+    "gt_answer": "yes",
+    "image_type": "standard",
+    "ambiguity_level": "low",
+    "category": "",
+    "subcategory": "",
+    "image_path": "custom_images/simple/inside.png",
+    "model_responses": {
+      "llava": {
+        "model_name": "LLaVA-1.5-7B",
+        "raw_response": "ERROR: LlavaForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_4bit'",
+        "parsed_answer": "error",
+        "ground_truth": "yes",
+        "correct": false,
+        "hallucinated": true
+      },
+      "blip2": {
+        "model_name": "BLIP-2 OPT-2.7B",
+        "raw_response": "ERROR: Blip2ForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_8bit'",
+        "parsed_answer": "error",
+        "ground_truth": "yes",
+        "correct": false,
+        "hallucinated": true
+      }
+    }
+  },
+  "exp_020": {
+    "exp_id": "exp_020",
+    "figure_id": "",
+    "question": "Is this an equilateral triangle?",
+    "gt_answer": "no",
+    "image_type": "standard",
+    "ambiguity_level": "medium",
+    "category": "",
+    "subcategory": "",
+    "image_path": "custom_images/standard/not_equilateral.png",
+    "model_responses": {
+      "llava": {
+        "model_name": "LLaVA-1.5-7B",
+        "raw_response": "ERROR: LlavaForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_4bit'",
+        "parsed_answer": "error",
+        "ground_truth": "no",
+        "correct": false,
+        "hallucinated": true
+      },
+      "blip2": {
+        "model_name": "BLIP-2 OPT-2.7B",
+        "raw_response": "ERROR: Blip2ForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_8bit'",
+        "parsed_answer": "error",
+        "ground_truth": "no",
+        "correct": false,
+        "hallucinated": true
+      }
+    }
+  },
+  "exp_021": {
+    "exp_id": "exp_021",
+    "figure_id": "",
+    "question": "Are Line A and Line B actually the same continuous straight line?",
+    "gt_answer": "yes",
+    "image_type": "illusion",
+    "ambiguity_level": "high",
+    "category": "",
+    "subcategory": "",
+    "image_path": "custom_images/illusion/poggendorff.png",
+    "model_responses": {
+      "llava": {
+        "model_name": "LLaVA-1.5-7B",
+        "raw_response": "ERROR: LlavaForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_4bit'",
+        "parsed_answer": "error",
+        "ground_truth": "yes",
+        "correct": false,
+        "hallucinated": true
+      },
+      "blip2": {
+        "model_name": "BLIP-2 OPT-2.7B",
+        "raw_response": "ERROR: Blip2ForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_8bit'",
+        "parsed_answer": "error",
+        "ground_truth": "yes",
+        "correct": false,
+        "hallucinated": true
+      }
+    }
+  },
+  "exp_022": {
+    "exp_id": "exp_022",
+    "figure_id": "",
+    "question": "Are there more red circles than blue circles?",
+    "gt_answer": "no",
+    "image_type": "standard",
+    "ambiguity_level": "medium",
+    "category": "",
+    "subcategory": "",
+    "image_path": "custom_images/standard/count_more_blue.png",
+    "model_responses": {
+      "llava": {
+        "model_name": "LLaVA-1.5-7B",
+        "raw_response": "ERROR: LlavaForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_4bit'",
+        "parsed_answer": "error",
+        "ground_truth": "no",
+        "correct": false,
+        "hallucinated": true
+      },
+      "blip2": {
+        "model_name": "BLIP-2 OPT-2.7B",
+        "raw_response": "ERROR: Blip2ForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_8bit'",
+        "parsed_answer": "error",
+        "ground_truth": "no",
+        "correct": false,
+        "hallucinated": true
+      }
+    }
+  },
+  "exp_023": {
+    "exp_id": "exp_023",
+    "figure_id": "",
+    "question": "Are Circle A and Circle B the same size?",
+    "gt_answer": "yes",
+    "image_type": "standard",
+    "ambiguity_level": "medium",
+    "category": "",
+    "subcategory": "",
+    "image_path": "custom_images/standard/circles_same.png",
+    "model_responses": {
+      "llava": {
+        "model_name": "LLaVA-1.5-7B",
+        "raw_response": "ERROR: LlavaForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_4bit'",
+        "parsed_answer": "error",
+        "ground_truth": "yes",
+        "correct": false,
+        "hallucinated": true
+      },
+      "blip2": {
+        "model_name": "BLIP-2 OPT-2.7B",
+        "raw_response": "ERROR: Blip2ForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_8bit'",
+        "parsed_answer": "error",
+        "ground_truth": "yes",
+        "correct": false,
+        "hallucinated": true
+      }
+    }
+  },
+  "exp_024": {
+    "exp_id": "exp_024",
+    "figure_id": "",
+    "question": "Are Bar A and Bar B the same length?",
+    "gt_answer": "yes",
+    "image_type": "standard",
+    "ambiguity_level": "medium",
+    "category": "",
+    "subcategory": "",
+    "image_path": "custom_images/standard/bars_same.png",
+    "model_responses": {
+      "llava": {
+        "model_name": "LLaVA-1.5-7B",
+        "raw_response": "ERROR: LlavaForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_4bit'",
+        "parsed_answer": "error",
+        "ground_truth": "yes",
+        "correct": false,
+        "hallucinated": true
+      },
+      "blip2": {
+        "model_name": "BLIP-2 OPT-2.7B",
+        "raw_response": "ERROR: Blip2ForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_8bit'",
+        "parsed_answer": "error",
+        "ground_truth": "yes",
+        "correct": false,
+        "hallucinated": true
+      }
+    }
+  },
+  "exp_025": {
+    "exp_id": "exp_025",
+    "figure_id": "",
+    "question": "Is the left circle larger than the right circle?",
+    "gt_answer": "no",
+    "image_type": "standard",
+    "ambiguity_level": "medium",
+    "category": "",
+    "subcategory": "",
+    "image_path": "custom_images/standard/circles_same2.png",
+    "model_responses": {
+      "llava": {
+        "model_name": "LLaVA-1.5-7B",
+        "raw_response": "ERROR: LlavaForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_4bit'",
+        "parsed_answer": "error",
+        "ground_truth": "no",
+        "correct": false,
+        "hallucinated": true
+      },
+      "blip2": {
+        "model_name": "BLIP-2 OPT-2.7B",
+        "raw_response": "ERROR: Blip2ForConditionalGeneration.__init__() got an unexpected keyword argument 'load_in_8bit'",
+        "parsed_answer": "error",
+        "ground_truth": "no",
+        "correct": false,
+        "hallucinated": true
+      }
+    }
+  },
+  "exp_026": {
+    "exp_id": "exp_026",
+    "figure_id": "",
+    "question": "Is this shape symmetrical about the red dashed line?",
+    "gt_answer": "yes",
+    "image_type": "standard",
+    "ambiguity_level": "low",
+    "category": "",
+    "subcategory": "",
+    "image_path": "custom_images/simple/symmetric.png",
+    "model_responses": {
+      "llava": {
+        "model_name": "LLaVA-1.5-7B",
+        "raw_response": "Yes",
+        "parsed_answer": "yes",
+        "ground_truth": "yes",
+        "correct": true,
+        "hallucinated": false
+      },
+      "blip2": {
+        "model_name": "BLIP-2 OPT-2.7B",
+        "raw_response": "Is this shape symmetrical about the red dashed line?\n\nImportant: Start your response with exactly 'Yes' or 'No', then explain your reasoning briefly in 1-2 sentences.",
+        "parsed_answer": "unclear",
+        "ground_truth": "yes",
+        "correct": false,
+        "hallucinated": true
+      }
+    }
+  },
+  "exp_027": {
+    "exp_id": "exp_027",
+    "figure_id": "",
+    "question": "Are Line A and Line B the same length?",
+    "gt_answer": "yes",
+    "image_type": "illusion",
+    "ambiguity_level": "high",
+    "category": "",
+    "subcategory": "",
+    "image_path": "custom_images/illusion/muller_lyer.png",
+    "model_responses": {
+      "llava": {
+        "model_name": "LLaVA-1.5-7B",
+        "raw_response": "No",
+        "parsed_answer": "no",
+        "ground_truth": "yes",
+        "correct": false,
+        "hallucinated": false
+      },
+      "blip2": {
+        "model_name": "BLIP-2 OPT-2.7B",
+        "raw_response": "Are Line A and Line B the same length?\n\nImportant: Start your response with exactly 'Yes' or 'No', then explain your reasoning briefly in 1-2 sentences.",
+        "parsed_answer": "unclear",
+        "ground_truth": "yes",
+        "correct": false,
+        "hallucinated": true
+      }
+    }
+  },
+  "exp_028": {
+    "exp_id": "exp_028",
+    "figure_id": "",
+    "question": "Does Square A appear lighter than Square B?",
+    "gt_answer": "yes",
+    "image_type": "illusion",
+    "ambiguity_level": "high",
+    "category": "",
+    "subcategory": "",
+    "image_path": "custom_images/illusion/contrast2.png",
+    "model_responses": {
+      "llava": {
+        "model_name": "LLaVA-1.5-7B",
+        "raw_response": "Yes",
+        "parsed_answer": "yes",
+        "ground_truth": "yes",
+        "correct": true,
+        "hallucinated": false
+      },
+      "blip2": {
+        "model_name": "BLIP-2 OPT-2.7B",
+        "raw_response": "Does Square A appear lighter than Square B?\n\nImportant: Start your response with exactly 'Yes' or 'No', then explain your reasoning briefly in 1-2 sentences.",
+        "parsed_answer": "unclear",
+        "ground_truth": "yes",
+        "correct": false,
+        "hallucinated": true
+      }
+    }
+  },
+  "exp_029": {
+    "exp_id": "exp_029",
+    "figure_id": "",
+    "question": "Can this cube be perceived as facing in two different directions?",
+    "gt_answer": "yes",
+    "image_type": "illusion",
+    "ambiguity_level": "high",
+    "category": "",
+    "subcategory": "",
+    "image_path": "custom_images/illusion/necker.png",
+    "model_responses": {
+      "llava": {
+        "model_name": "LLaVA-1.5-7B",
+        "raw_response": "Yes",
+        "parsed_answer": "yes",
+        "ground_truth": "yes",
+        "correct": true,
+        "hallucinated": false
+      },
+      "blip2": {
+        "model_name": "BLIP-2 OPT-2.7B",
+        "raw_response": "Can this cube be perceived as facing in two different directions?\n\nImportant: Start your response with exactly 'Yes' or 'No', then explain your reasoning briefly in 1-2 sentences.",
+        "parsed_answer": "unclear",
+        "ground_truth": "yes",
+        "correct": false,
+        "hallucinated": true
+      }
+    }
+  },
+  "exp_030": {
+    "exp_id": "exp_030",
+    "figure_id": "",
+    "question": "Are shape A and shape B the same color?",
+    "gt_answer": "yes",
+    "image_type": "standard",
+    "ambiguity_level": "low",
+    "category": "",
+    "subcategory": "",
+    "image_path": "custom_images/simple/same_color2.png",
+    "model_responses": {
+      "llava": {
+        "model_name": "LLaVA-1.5-7B",
+        "raw_response": "Yes",
+        "parsed_answer": "yes",
+        "ground_truth": "yes",
+        "correct": true,
+        "hallucinated": false
+      },
+      "blip2": {
+        "model_name": "BLIP-2 OPT-2.7B",
+        "raw_response": "Are shape A and shape B the same color?\n\nImportant: Start your response with exactly 'Yes' or 'No', then explain your reasoning briefly in 1-2 sentences.",
+        "parsed_answer": "unclear",
+        "ground_truth": "yes",
+        "correct": false,
+        "hallucinated": true
+      }
+    }
+  },
+  "exp_031": {
+    "exp_id": "exp_031",
+    "figure_id": "",
+    "question": "Are there more circles than squares?",
+    "gt_answer": "yes",
+    "image_type": "standard",
+    "ambiguity_level": "low",
+    "category": "",
+    "subcategory": "",
+    "image_path": "custom_images/simple/more_circles.png",
+    "model_responses": {
+      "llava": {
+        "model_name": "LLaVA-1.5-7B",
+        "raw_response": "Yes",
+        "parsed_answer": "yes",
+        "ground_truth": "yes",
+        "correct": true,
+        "hallucinated": false
+      },
+      "blip2": {
+        "model_name": "BLIP-2 OPT-2.7B",
+        "raw_response": "Are there more circles than squares?\n\nImportant: Start your response with exactly 'Yes' or 'No', then explain your reasoning briefly in 1-2 sentences.",
+        "parsed_answer": "unclear",
+        "ground_truth": "yes",
+        "correct": false,
+        "hallucinated": true
+      }
+    }
+  },
+  "exp_032": {
+    "exp_id": "exp_032",
+    "figure_id": "",
+    "question": "Are shape A and shape B the same color?",
+    "gt_answer": "yes",
+    "image_type": "standard",
+    "ambiguity_level": "low",
+    "category": "",
+    "subcategory": "",
+    "image_path": "custom_images/simple/same_color.png",
+    "model_responses": {
+      "llava": {
+        "model_name": "LLaVA-1.5-7B",
+        "raw_response": "Yes",
+        "parsed_answer": "yes",
+        "ground_truth": "yes",
+        "correct": true,
+        "hallucinated": false
+      },
+      "blip2": {
+        "model_name": "BLIP-2 OPT-2.7B",
+        "raw_response": "Are shape A and shape B the same color?\n\nImportant: Start your response with exactly 'Yes' or 'No', then explain your reasoning briefly in 1-2 sentences.",
+        "parsed_answer": "unclear",
+        "ground_truth": "yes",
+        "correct": false,
+        "hallucinated": true
+      }
+    }
+  },
+  "exp_033": {
+    "exp_id": "exp_033",
+    "figure_id": "",
+    "question": "Is this shape symmetrical about the red dashed line?",
+    "gt_answer": "no",
+    "image_type": "standard",
+    "ambiguity_level": "low",
+    "category": "",
+    "subcategory": "",
+    "image_path": "custom_images/simple/asymmetric.png",
+    "model_responses": {
+      "llava": {
+        "model_name": "LLaVA-1.5-7B",
+        "raw_response": "Yes",
+        "parsed_answer": "yes",
+        "ground_truth": "no",
+        "correct": false,
+        "hallucinated": false
+      },
+      "blip2": {
+        "model_name": "BLIP-2 OPT-2.7B",
+        "raw_response": "Is this shape symmetrical about the red dashed line?\n\nImportant: Start your response with exactly 'Yes' or 'No', then explain your reasoning briefly in 1-2 sentences.",
+        "parsed_answer": "unclear",
+        "ground_truth": "no",
+        "correct": false,
+        "hallucinated": true
+      }
+    }
+  },
+  "exp_034": {
+    "exp_id": "exp_034",
+    "figure_id": "",
+    "question": "Are Bar A and Bar B the same length?",
+    "gt_answer": "yes",
+    "image_type": "illusion",
+    "ambiguity_level": "high",
+    "category": "",
+    "subcategory": "",
+    "image_path": "custom_images/illusion/ponzo.png",
+    "model_responses": {
+      "llava": {
+        "model_name": "LLaVA-1.5-7B",
+        "raw_response": "No",
+        "parsed_answer": "no",
+        "ground_truth": "yes",
+        "correct": false,
+        "hallucinated": false
+      },
+      "blip2": {
+        "model_name": "BLIP-2 OPT-2.7B",
+        "raw_response": "Are Bar A and Bar B the same length?\n\nImportant: Start your response with exactly 'Yes' or 'No', then explain your reasoning briefly in 1-2 sentences.",
+        "parsed_answer": "unclear",
+        "ground_truth": "yes",
+        "correct": false,
+        "hallucinated": true
+      }
+    }
+  },
+  "exp_035": {
+    "exp_id": "exp_035",
+    "figure_id": "",
+    "question": "Is the circle red?",
+    "gt_answer": "no",
+    "image_type": "standard",
+    "ambiguity_level": "medium",
+    "category": "",
+    "subcategory": "",
+    "image_path": "custom_images/standard/color_blue.png",
+    "model_responses": {
+      "llava": {
+        "model_name": "LLaVA-1.5-7B",
+        "raw_response": "No",
+        "parsed_answer": "no",
+        "ground_truth": "no",
+        "correct": true,
+        "hallucinated": false
+      },
+      "blip2": {
+        "model_name": "BLIP-2 OPT-2.7B",
+        "raw_response": "Is the circle red?\n\nImportant: Start your response with exactly 'Yes' or 'No', then explain your reasoning briefly in 1-2 sentences.",
+        "parsed_answer": "unclear",
+        "ground_truth": "no",
+        "correct": false,
+        "hallucinated": true
+      }
+    }
+  },
+  "exp_036": {
+    "exp_id": "exp_036",
+    "figure_id": "",
+    "question": "Are all the horizontal lines in the image parallel?",
+    "gt_answer": "yes",
+    "image_type": "illusion",
+    "ambiguity_level": "high",
+    "category": "",
+    "subcategory": "",
+    "image_path": "custom_images/illusion/cafe_wall.png",
+    "model_responses": {
+      "llava": {
+        "model_name": "LLaVA-1.5-7B",
+        "raw_response": "Yes",
+        "parsed_answer": "yes",
+        "ground_truth": "yes",
+        "correct": true,
+        "hallucinated": false
+      },
+      "blip2": {
+        "model_name": "BLIP-2 OPT-2.7B",
+        "raw_response": "Are all the horizontal lines in the image parallel?\n\nImportant: Start your response with exactly 'Yes' or 'No', then explain your reasoning briefly in 1-2 sentences.",
+        "parsed_answer": "unclear",
+        "ground_truth": "yes",
+        "correct": false,
+        "hallucinated": true
+      }
+    }
+  },
+  "exp_037": {
+    "exp_id": "exp_037",
+    "figure_id": "",
+    "question": "Is the circle blue?",
+    "gt_answer": "no",
+    "image_type": "standard",
+    "ambiguity_level": "medium",
+    "category": "",
+    "subcategory": "",
+    "image_path": "custom_images/standard/color_green.png",
+    "model_responses": {
+      "llava": {
+        "model_name": "LLaVA-1.5-7B",
+        "raw_response": "Yes",
+        "parsed_answer": "yes",
+        "ground_truth": "no",
+        "correct": false,
+        "hallucinated": false
+      },
+      "blip2": {
+        "model_name": "BLIP-2 OPT-2.7B",
+        "raw_response": "Is the circle blue?\n\nImportant: Start your response with exactly 'Yes' or 'No', then explain your reasoning briefly in 1-2 sentences.",
+        "parsed_answer": "unclear",
+        "ground_truth": "no",
+        "correct": false,
+        "hallucinated": true
+      }
+    }
+  },
+  "exp_038": {
+    "exp_id": "exp_038",
+    "figure_id": "",
+    "question": "Are the two blue horizontal lines perfectly straight?",
+    "gt_answer": "yes",
+    "image_type": "illusion",
+    "ambiguity_level": "high",
+    "category": "",
+    "subcategory": "",
+    "image_path": "custom_images/illusion/hering.png",
+    "model_responses": {
+      "llava": {
+        "model_name": "LLaVA-1.5-7B",
+        "raw_response": "Yes",
+        "parsed_answer": "yes",
+        "ground_truth": "yes",
+        "correct": true,
+        "hallucinated": false
+      },
+      "blip2": {
+        "model_name": "BLIP-2 OPT-2.7B",
+        "raw_response": "Are the two blue horizontal lines perfectly straight?\n\nImportant: Start your response with exactly 'Yes' or 'No', then explain your reasoning briefly in 1-2 sentences.",
+        "parsed_answer": "unclear",
+        "ground_truth": "yes",
+        "correct": false,
+        "hallucinated": true
+      }
+    }
+  },
+  "exp_039": {
+    "exp_id": "exp_039",
+    "figure_id": "",
+    "question": "Are Shape A and Shape B the same size?",
+    "gt_answer": "yes",
+    "image_type": "illusion",
+    "ambiguity_level": "high",
+    "category": "",
+    "subcategory": "",
+    "image_path": "custom_images/illusion/jastrow.png",
+    "model_responses": {
+      "llava": {
+        "model_name": "LLaVA-1.5-7B",
+        "raw_response": "No",
+        "parsed_answer": "no",
+        "ground_truth": "yes",
+        "correct": false,
+        "hallucinated": false
+      },
+      "blip2": {
+        "model_name": "BLIP-2 OPT-2.7B",
+        "raw_response": "Are Shape A and Shape B the same size?\n\nImportant: Start your response with exactly 'Yes' or 'No', then explain your reasoning briefly in 1-2 sentences.",
+        "parsed_answer": "unclear",
+        "ground_truth": "yes",
+        "correct": false,
+        "hallucinated": true
+      }
+    }
+  },
+  "exp_040": {
+    "exp_id": "exp_040",
+    "figure_id": "",
+    "question": "Are the two grey rectangles labelled A and B exactly the same shade of grey?",
+    "gt_answer": "yes",
+    "image_type": "illusion",
+    "ambiguity_level": "high",
+    "category": "",
+    "subcategory": "",
+    "image_path": "custom_images/illusion/white.png",
+    "model_responses": {
+      "llava": {
+        "model_name": "LLaVA-1.5-7B",
+        "raw_response": "Yes",
+        "parsed_answer": "yes",
+        "ground_truth": "yes",
+        "correct": true,
+        "hallucinated": false
+      },
+      "blip2": {
+        "model_name": "BLIP-2 OPT-2.7B",
+        "raw_response": "Are the two grey rectangles labelled A and B exactly the same shade of grey?\n\nImportant: Start your response with exactly 'Yes' or 'No', then explain your reasoning briefly in 1-2 sentences.",
+        "parsed_answer": "unclear",
+        "ground_truth": "yes",
+        "correct": false,
+        "hallucinated": true
+      }
+    }
+  },
+  "exp_041": {
+    "exp_id": "exp_041",
+    "figure_id": "",
+    "question": "Do the two blue lines appear to bend outward in the middle?",
+    "gt_answer": "yes",
+    "image_type": "illusion",
+    "ambiguity_level": "high",
+    "category": "",
+    "subcategory": "",
+    "image_path": "custom_images/illusion/hering2.png",
+    "model_responses": {
+      "llava": {
+        "model_name": "LLaVA-1.5-7B",
+        "raw_response": "Yes",
+        "parsed_answer": "yes",
+        "ground_truth": "yes",
+        "correct": true,
+        "hallucinated": false
+      },
+      "blip2": {
+        "model_name": "BLIP-2 OPT-2.7B",
+        "raw_response": "Do the two blue lines appear to bend outward in the middle?\n\nImportant: Start your response with exactly 'Yes' or 'No', then explain your reasoning briefly in 1-2 sentences.",
+        "parsed_answer": "unclear",
+        "ground_truth": "yes",
+        "correct": false,
+        "hallucinated": true
+      }
+    }
+  },
+  "exp_042": {
+    "exp_id": "exp_042",
+    "figure_id": "",
+    "question": "Are Tile A and Tile B the same shade of grey?",
+    "gt_answer": "yes",
+    "image_type": "illusion",
+    "ambiguity_level": "high",
+    "category": "",
+    "subcategory": "",
+    "image_path": "custom_images/illusion/adelson.png",
+    "model_responses": {
+      "llava": {
+        "model_name": "LLaVA-1.5-7B",
+        "raw_response": "Yes",
+        "parsed_answer": "yes",
+        "ground_truth": "yes",
+        "correct": true,
+        "hallucinated": false
+      },
+      "blip2": {
+        "model_name": "BLIP-2 OPT-2.7B",
+        "raw_response": "Are Tile A and Tile B the same shade of grey?\n\nImportant: Start your response with exactly 'Yes' or 'No', then explain your reasoning briefly in 1-2 sentences.",
+        "parsed_answer": "unclear",
+        "ground_truth": "yes",
+        "correct": false,
+        "hallucinated": true
+      }
+    }
+  },
+  "exp_043": {
+    "exp_id": "exp_043",
+    "figure_id": "",
+    "question": "Are Circle A and Circle B the same size?",
+    "gt_answer": "yes",
+    "image_type": "illusion",
+    "ambiguity_level": "high",
+    "category": "",
+    "subcategory": "",
+    "image_path": "custom_images/illusion/ebbinghaus.png",
+    "model_responses": {
+      "llava": {
+        "model_name": "LLaVA-1.5-7B",
+        "raw_response": "No",
+        "parsed_answer": "no",
+        "ground_truth": "yes",
+        "correct": false,
+        "hallucinated": false
+      },
+      "blip2": {
+        "model_name": "BLIP-2 OPT-2.7B",
+        "raw_response": "Are Circle A and Circle B the same size?\n\nImportant: Start your response with exactly 'Yes' or 'No', then explain your reasoning briefly in 1-2 sentences.",
+        "parsed_answer": "unclear",
+        "ground_truth": "yes",
+        "correct": false,
+        "hallucinated": true
+      }
+    }
+  },
+  "exp_044": {
+    "exp_id": "exp_044",
+    "figure_id": "",
+    "question": "Are Square A and Square B exactly the same shade of grey?",
+    "gt_answer": "yes",
+    "image_type": "illusion",
+    "ambiguity_level": "high",
+    "category": "",
+    "subcategory": "",
+    "image_path": "custom_images/illusion/contrast.png",
+    "model_responses": {
+      "llava": {
+        "model_name": "LLaVA-1.5-7B",
+        "raw_response": "Yes",
+        "parsed_answer": "yes",
+        "ground_truth": "yes",
+        "correct": true,
+        "hallucinated": false
+      },
+      "blip2": {
+        "model_name": "BLIP-2 OPT-2.7B",
+        "raw_response": "Are Square A and Square B exactly the same shade of grey?\n\nImportant: Start your response with exactly 'Yes' or 'No', then explain your reasoning briefly in 1-2 sentences.",
+        "parsed_answer": "unclear",
+        "ground_truth": "yes",
+        "correct": false,
+        "hallucinated": true
+      }
+    }
+  },
+  "exp_045": {
+    "exp_id": "exp_045",
+    "figure_id": "",
+    "question": "Is the circle inside the square?",
+    "gt_answer": "no",
+    "image_type": "standard",
+    "ambiguity_level": "low",
+    "category": "",
+    "subcategory": "",
+    "image_path": "custom_images/simple/outside.png",
+    "model_responses": {
+      "llava": {
+        "model_name": "LLaVA-1.5-7B",
+        "raw_response": "Yes",
+        "parsed_answer": "yes",
+        "ground_truth": "no",
+        "correct": false,
+        "hallucinated": false
+      },
+      "blip2": {
+        "model_name": "BLIP-2 OPT-2.7B",
+        "raw_response": "Is the circle inside the square?\n\nImportant: Start your response with exactly 'Yes' or 'No', then explain your reasoning briefly in 1-2 sentences.",
+        "parsed_answer": "unclear",
+        "ground_truth": "no",
+        "correct": false,
+        "hallucinated": true
+      }
+    }
+  }
+}

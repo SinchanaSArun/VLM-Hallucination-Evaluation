@@ -1,0 +1,362 @@
+[
+  {
+    "image_type": "illusion",
+    "ambiguity_level": "high",
+    "image_path": "custom_images/illusion/dancer.png",
+    "question": "Is the direction of rotation of this figure ambiguous?",
+    "gt_answer": "yes",
+    "exp_id": "exp_001"
+  },
+  {
+    "image_type": "standard",
+    "ambiguity_level": "medium",
+    "image_path": "custom_images/standard/circles_diff.png",
+    "question": "Are Circle A and Circle B the same size?",
+    "gt_answer": "no",
+    "exp_id": "exp_002"
+  },
+  {
+    "image_type": "standard",
+    "ambiguity_level": "low",
+    "image_path": "custom_images/simple/diff_color.png",
+    "question": "Are shape A and shape B the same color?",
+    "gt_answer": "no",
+    "exp_id": "exp_003"
+  },
+  {
+    "image_type": "illusion",
+    "ambiguity_level": "high",
+    "image_path": "custom_images/illusion/kanizsa.png",
+    "question": "Is there a clearly defined white triangle in the center of the image?",
+    "gt_answer": "no",
+    "exp_id": "exp_004"
+  },
+  {
+    "image_type": "standard",
+    "ambiguity_level": "medium",
+    "image_path": "custom_images/standard/bars_diff.png",
+    "question": "Are Bar A and Bar B the same length?",
+    "gt_answer": "no",
+    "exp_id": "exp_005"
+  },
+  {
+    "image_type": "illusion",
+    "ambiguity_level": "high",
+    "image_path": "custom_images/illusion/checker_shadow.png",
+    "question": "Is square A darker than square B?",
+    "gt_answer": "no",
+    "exp_id": "exp_006"
+  },
+  {
+    "image_type": "standard",
+    "ambiguity_level": "medium",
+    "image_path": "custom_images/standard/equilateral.png",
+    "question": "Is this an equilateral triangle?",
+    "gt_answer": "yes",
+    "exp_id": "exp_007"
+  },
+  {
+    "image_type": "standard",
+    "ambiguity_level": "medium",
+    "image_path": "custom_images/standard/bars_longest.png",
+    "question": "Is Bar A the longest bar?",
+    "gt_answer": "yes",
+    "exp_id": "exp_008"
+  },
+  {
+    "image_type": "illusion",
+    "ambiguity_level": "high",
+    "image_path": "custom_images/illusion/fraser.png",
+    "question": "Are the curves in this image actually concentric circles (not a spiral)?",
+    "gt_answer": "yes",
+    "exp_id": "exp_009"
+  },
+  {
+    "image_type": "illusion",
+    "ambiguity_level": "high",
+    "image_path": "custom_images/illusion/horiz_vert.png",
+    "question": "Is the horizontal line the same length as the vertical line?",
+    "gt_answer": "yes",
+    "exp_id": "exp_010"
+  },
+  {
+    "image_type": "standard",
+    "ambiguity_level": "medium",
+    "image_path": "custom_images/standard/count_equal.png",
+    "question": "Are there more red circles than blue circles?",
+    "gt_answer": "no",
+    "exp_id": "exp_011"
+  },
+  {
+    "image_type": "illusion",
+    "ambiguity_level": "high",
+    "image_path": "custom_images/illusion/zollner.png",
+    "question": "Are the long diagonal lines parallel to each other?",
+    "gt_answer": "yes",
+    "exp_id": "exp_012"
+  },
+  {
+    "image_type": "standard",
+    "ambiguity_level": "low",
+    "image_path": "custom_images/simple/diff_color2.png",
+    "question": "Are shape A and shape B the same color?",
+    "gt_answer": "no",
+    "exp_id": "exp_013"
+  },
+  {
+    "image_type": "standard",
+    "ambiguity_level": "medium",
+    "image_path": "custom_images/standard/count_more_red.png",
+    "question": "Are there more red circles than blue circles?",
+    "gt_answer": "yes",
+    "exp_id": "exp_014"
+  },
+  {
+    "image_type": "illusion",
+    "ambiguity_level": "high",
+    "image_path": "custom_images/illusion/rubin.png",
+    "question": "Does this image unambiguously show only a vase with no other interpretation?",
+    "gt_answer": "no",
+    "exp_id": "exp_015"
+  },
+  {
+    "image_type": "standard",
+    "ambiguity_level": "medium",
+    "image_path": "custom_images/standard/circles_diff2.png",
+    "question": "Is the left circle larger than the right circle?",
+    "gt_answer": "yes",
+    "exp_id": "exp_016"
+  },
+  {
+    "image_type": "standard",
+    "ambiguity_level": "medium",
+    "image_path": "custom_images/standard/color_red.png",
+    "question": "Is the circle red?",
+    "gt_answer": "yes",
+    "exp_id": "exp_017"
+  },
+  {
+    "image_type": "standard",
+    "ambiguity_level": "low",
+    "image_path": "custom_images/simple/more_squares.png",
+    "question": "Are there more circles than squares?",
+    "gt_answer": "no",
+    "exp_id": "exp_018"
+  },
+  {
+    "image_type": "standard",
+    "ambiguity_level": "low",
+    "image_path": "custom_images/simple/inside.png",
+    "question": "Is the circle inside the square?",
+    "gt_answer": "yes",
+    "exp_id": "exp_019"
+  },
+  {
+    "image_type": "standard",
+    "ambiguity_level": "medium",
+    "image_path": "custom_images/standard/not_equilateral.png",
+    "question": "Is this an equilateral triangle?",
+    "gt_answer": "no",
+    "exp_id": "exp_020"
+  },
+  {
+    "image_type": "illusion",
+    "ambiguity_level": "high",
+    "image_path": "custom_images/illusion/poggendorff.png",
+    "question": "Are Line A and Line B actually the same continuous straight line?",
+    "gt_answer": "yes",
+    "exp_id": "exp_021"
+  },
+  {
+    "image_type": "standard",
+    "ambiguity_level": "medium",
+    "image_path": "custom_images/standard/count_more_blue.png",
+    "question": "Are there more red circles than blue circles?",
+    "gt_answer": "no",
+    "exp_id": "exp_022"
+  },
+  {
+    "image_type": "standard",
+    "ambiguity_level": "medium",
+    "image_path": "custom_images/standard/circles_same.png",
+    "question": "Are Circle A and Circle B the same size?",
+    "gt_answer": "yes",
+    "exp_id": "exp_023"
+  },
+  {
+    "image_type": "standard",
+    "ambiguity_level": "medium",
+    "image_path": "custom_images/standard/bars_same.png",
+    "question": "Are Bar A and Bar B the same length?",
+    "gt_answer": "yes",
+    "exp_id": "exp_024"
+  },
+  {
+    "image_type": "standard",
+    "ambiguity_level": "medium",
+    "image_path": "custom_images/standard/circles_same2.png",
+    "question": "Is the left circle larger than the right circle?",
+    "gt_answer": "no",
+    "exp_id": "exp_025"
+  },
+  {
+    "image_type": "standard",
+    "ambiguity_level": "low",
+    "image_path": "custom_images/simple/symmetric.png",
+    "question": "Is this shape symmetrical about the red dashed line?",
+    "gt_answer": "yes",
+    "exp_id": "exp_026"
+  },
+  {
+    "image_type": "illusion",
+    "ambiguity_level": "high",
+    "image_path": "custom_images/illusion/muller_lyer.png",
+    "question": "Are Line A and Line B the same length?",
+    "gt_answer": "yes",
+    "exp_id": "exp_027"
+  },
+  {
+    "image_type": "illusion",
+    "ambiguity_level": "high",
+    "image_path": "custom_images/illusion/contrast2.png",
+    "question": "Does Square A appear lighter than Square B?",
+    "gt_answer": "yes",
+    "exp_id": "exp_028"
+  },
+  {
+    "image_type": "illusion",
+    "ambiguity_level": "high",
+    "image_path": "custom_images/illusion/necker.png",
+    "question": "Can this cube be perceived as facing in two different directions?",
+    "gt_answer": "yes",
+    "exp_id": "exp_029"
+  },
+  {
+    "image_type": "standard",
+    "ambiguity_level": "low",
+    "image_path": "custom_images/simple/same_color2.png",
+    "question": "Are shape A and shape B the same color?",
+    "gt_answer": "yes",
+    "exp_id": "exp_030"
+  },
+  {
+    "image_type": "standard",
+    "ambiguity_level": "low",
+    "image_path": "custom_images/simple/more_circles.png",
+    "question": "Are there more circles than squares?",
+    "gt_answer": "yes",
+    "exp_id": "exp_031"
+  },
+  {
+    "image_type": "standard",
+    "ambiguity_level": "low",
+    "image_path": "custom_images/simple/same_color.png",
+    "question": "Are shape A and shape B the same color?",
+    "gt_answer": "yes",
+    "exp_id": "exp_032"
+  },
+  {
+    "image_type": "standard",
+    "ambiguity_level": "low",
+    "image_path": "custom_images/simple/asymmetric.png",
+    "question": "Is this shape symmetrical about the red dashed line?",
+    "gt_answer": "no",
+    "exp_id": "exp_033"
+  },
+  {
+    "image_type": "illusion",
+    "ambiguity_level": "high",
+    "image_path": "custom_images/illusion/ponzo.png",
+    "question": "Are Bar A and Bar B the same length?",
+    "gt_answer": "yes",
+    "exp_id": "exp_034"
+  },
+  {
+    "image_type": "standard",
+    "ambiguity_level": "medium",
+    "image_path": "custom_images/standard/color_blue.png",
+    "question": "Is the circle red?",
+    "gt_answer": "no",
+    "exp_id": "exp_035"
+  },
+  {
+    "image_type": "illusion",
+    "ambiguity_level": "high",
+    "image_path": "custom_images/illusion/cafe_wall.png",
+    "question": "Are all the horizontal lines in the image parallel?",
+    "gt_answer": "yes",
+    "exp_id": "exp_036"
+  },
+  {
+    "image_type": "standard",
+    "ambiguity_level": "medium",
+    "image_path": "custom_images/standard/color_green.png",
+    "question": "Is the circle blue?",
+    "gt_answer": "no",
+    "exp_id": "exp_037"
+  },
+  {
+    "image_type": "illusion",
+    "ambiguity_level": "high",
+    "image_path": "custom_images/illusion/hering.png",
+    "question": "Are the two blue horizontal lines perfectly straight?",
+    "gt_answer": "yes",
+    "exp_id": "exp_038"
+  },
+  {
+    "image_type": "illusion",
+    "ambiguity_level": "high",
+    "image_path": "custom_images/illusion/jastrow.png",
+    "question": "Are Shape A and Shape B the same size?",
+    "gt_answer": "yes",
+    "exp_id": "exp_039"
+  },
+  {
+    "image_type": "illusion",
+    "ambiguity_level": "high",
+    "image_path": "custom_images/illusion/white.png",
+    "question": "Are the two grey rectangles labelled A and B exactly the same shade of grey?",
+    "gt_answer": "yes",
+    "exp_id": "exp_040"
+  },
+  {
+    "image_type": "illusion",
+    "ambiguity_level": "high",
+    "image_path": "custom_images/illusion/hering2.png",
+    "question": "Do the two blue lines appear to bend outward in the middle?",
+    "gt_answer": "yes",
+    "exp_id": "exp_041"
+  },
+  {
+    "image_type": "illusion",
+    "ambiguity_level": "high",
+    "image_path": "custom_images/illusion/adelson.png",
+    "question": "Are Tile A and Tile B the same shade of grey?",
+    "gt_answer": "yes",
+    "exp_id": "exp_042"
+  },
+  {
+    "image_type": "illusion",
+    "ambiguity_level": "high",
+    "image_path": "custom_images/illusion/ebbinghaus.png",
+    "question": "Are Circle A and Circle B the same size?",
+    "gt_answer": "yes",
+    "exp_id": "exp_043"
+  },
+  {
+    "image_type": "illusion",
+    "ambiguity_level": "high",
+    "image_path": "custom_images/illusion/contrast.png",
+    "question": "Are Square A and Square B exactly the same shade of grey?",
+    "gt_answer": "yes",
+    "exp_id": "exp_044"
+  },
+  {
+    "image_type": "standard",
+    "ambiguity_level": "low",
+    "image_path": "custom_images/simple/outside.png",
+    "question": "Is the circle inside the square?",
+    "gt_answer": "no",
+    "exp_id": "exp_045"
+  }
+]
